@@ -1,12 +1,20 @@
 #!/usr/bin/python3
 import turtle
+turtle.shape("turtle")
+turtle.speed(3)
+turtle.width(4)
+turtle.bgcolor("black")
+turtle.color("cyan")
 turtle.forward(100)
 turtle.left(90)
+turtle.color("violet")
 turtle.forward(100)
 turtle.left(90)
 turtle.forward(100)
 turtle.right(90)
+turtle.color("pink")
 turtle.forward(100)
 turtle.right(90)
 turtle.forward(100)
+turtle.done()
 

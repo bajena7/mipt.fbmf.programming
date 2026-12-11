@@ -2,5 +2,7 @@
 import turtle
 turtle.shape("turtle")
 turtle.speed(0)
- for i in range(20):
-     turtle.forward(
+for i in range(60):
+     turtle.forward(i*4)
+     turtle.right(91)
+turtle.done()
